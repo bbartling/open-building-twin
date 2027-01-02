@@ -29,7 +29,7 @@ Keep schedules, time step and solver out of the optimizer. Compare those as sepa
 - A result on a bound is a finding, not an answer. Report it.
 - A run with a Severe or Fatal error has no score. Stop, do not give it a bad number.
 
-Ready-made code in [demystifying-modelica-boptest-cdl](https://github.com/bbartling/demystifying-modelica-boptest-cdl):
+Ready-made code in [Open Building Twin](https://github.com/bbartling/open-building-twin):
 
 | File | Use it for |
 | --- | --- |

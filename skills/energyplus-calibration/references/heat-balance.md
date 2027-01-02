@@ -22,4 +22,4 @@ Choose from the physics of the building, write down why, and keep them fixed dur
 3. Compare each fuel, the peaks, the hourly room temperatures and the warnings, not only the yearly total.
 4. Read `eplusout.err` every time. EnergyPlus raises the time step by itself for finite differences.
 
-More: `energyplus-twin/PHYSICS.md` (55 settings, rules and a sensitivity matrix) in [demystifying-modelica-boptest-cdl](https://github.com/bbartling/demystifying-modelica-boptest-cdl), and the [Engineering Reference](https://bigladdersoftware.com/epx/docs/).
+More: `energyplus-twin/PHYSICS.md` (55 settings, rules and a sensitivity matrix) in [Open Building Twin](https://github.com/bbartling/open-building-twin), and the [Engineering Reference](https://bigladdersoftware.com/epx/docs/).
