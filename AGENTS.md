@@ -2,7 +2,7 @@
 
 Guide for AI agents and contributors. Read before changing lessons; add an enhancement-log entry when you do.
 
-For a new building or a UI change, start with the [engineering checklist](energyplus-twin/AGENTS.md). It covers the offline SciPy and service fitting routes, physics experiments, holdout evidence, live tuning and viewer verification. [EnergyPlus-MCP](energyplus-twin/MCP.md) is optional. The [Normal Framework app](https://github.com/normalframework/nf-hvac-functional-test) has its own source, packaging and release checks.
+For a new building or a UI change, start with the [engineering checklist](energyplus-twin/AGENTS.md). To calibrate a model or compare control sequences on it, follow the [calibration skill](skills/energyplus-calibration/SKILL.md). The checklist covers the offline SciPy and service fitting routes, physics experiments, holdout evidence, live tuning and viewer verification. [EnergyPlus-MCP](energyplus-twin/MCP.md) is optional. The [Normal Framework app](https://github.com/normalframework/nf-hvac-functional-test) has its own source, packaging and release checks.
 
 ## Purpose
 
@@ -48,6 +48,7 @@ Python 3.10+ (`.venv`; full `unittest` suite verified on 3.14.11), EnergyPlus 26
 
 | Date (CT) | Commit | What changed |
 | --- | --- | --- |
+| 2027-01-02 | this change | A [skill](skills/energyplus-calibration/SKILL.md) for AI agents: calibration to bills, heat balance settings, and control studies on the calibrated model. It points to the existing scripts and guides. |
 | 2027-01-01 | this change | BOPTEST and Unity are gone: Lessons 5, 9, 12 and 13, the paper, the setup script and their tests; the numbers stay free. Lesson 3 has its own `energyplus_tools.py`. Two buildings with the same model stay apart: the name of a building has a mark of its server, a link for another building begins without the readings and the score of the one before, and readings have to name the building of the link. Weather forecasts among the points no longer make the whole inbox be read. The HVAC tab says when a system has no drawing, and counts heat exchangers and tanks on water loops. Server 0.4.6. |
 | 2027-01-01 | this change | Values that can be trusted: an answer of EnergyPlus carries the moment it is for (`simulated_age_s`), so an old one is not shown as fresh. A link knows its building and refuses the readings of another. A relay lease ends with its review at the latest. Equipment without a cooling relay only heats; pretended cooling has to be asked for. The newest readings are found from the end of the inbox. The schematic draws evaporative coolers, desiccant units, newer DX coils, equipment before the mixing box and room units in one piece, and names what it can not draw (`not_drawn`): 89 % of 753 official example buildings are drawn completely, 57 % before. Server 0.4.5. |
 | 2027-01-01 | this change | One CDL file, two translations: the simulated year with the CDL thermostat runs an FMU of `HeatingThermostat.mo` (`controller/build_fmu.py`, Windows and Linux, committed) instead of a Python copy, and can be started in the Guideline 14 tab. The edge service is split by job (`service.js`, `ownership.js`, `operator_orders.js`, `records.js`). README: a drawn picture of the four steps, and that any IoT framework fits. Agent guide: what to change for which wish, and rules for large systems. Server 0.4.4. |
