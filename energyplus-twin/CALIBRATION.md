@@ -1,6 +1,6 @@
 # Calibrating a building before and after connecting the BAS
 
-Use this guide with [Tutorial 0](../demystifying-modelica-boptest-cdl/labs/tutorial00/README.md), the [offline SciPy example](examples/calibration/README.md) and the [machine-readable parameter catalog](data/calibration_policy.json). The catalog is also returned under `calibration` by `GET /api/agent`.
+For an AI agent, the short form is the [calibration skill](../skills/energyplus-calibration/SKILL.md). Use this guide with [Tutorial 0](../demystifying-modelica-boptest-cdl/labs/tutorial00/README.md), the [offline SciPy example](examples/calibration/README.md) and the [machine-readable parameter catalog](data/calibration_policy.json). The catalog is also returned under `calibration` by `GET /api/agent`.
 
 
 ## Five things that are easily mixed up
