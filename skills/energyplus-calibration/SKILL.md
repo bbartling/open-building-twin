@@ -25,7 +25,7 @@ Keep schedules, time step and solver out of the optimizer. Compare those as sepa
 - Scale every parameter to 0–1 and give it bounds with a source. Use `scipy.optimize.minimize` with bounded `Nelder-Mead`: EnergyPlus has no gradients and its answer is slightly rough.
 - Cache every run, set an evaluation budget, and start from at least three points. Different answers with the same score mean that the bills do not decide the number.
 - Minimize the squared error of each fuel, divided by its mean bill. Add a small pull toward the starting values when you have a reason for them.
-- Check `success` in the result. `false` means that the budget ran out, and the numbers are no fit.
+- Check `success` in the result. `false` means that the budget ran out. Double the budget: if the parameters stay where they are, say so and use them. If they move, there is no fit yet.
 - A result on a bound is a finding, not an answer. Report it.
 - A run with a Severe or Fatal error has no score. Stop, do not give it a bad number.
 
